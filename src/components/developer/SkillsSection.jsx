@@ -12,8 +12,9 @@ const ICONS = '/images/icons';
 const groups = [
   {
     key: 'development',
-    label: { en: 'Development', de: 'Entwicklung' },
+    label: { en: 'Languages', de: 'Sprachen' },
     items: [
+      { name: 'TypeScript' },
       { name: 'JavaScript', icon: 'javascript' },
       { name: 'Python', icon: 'python' },
       { name: 'Java', icon: 'java' },
@@ -22,19 +23,38 @@ const groups = [
   },
   {
     key: 'web',
-    label: { en: 'Web', de: 'Web' },
+    label: { en: 'Frontend', de: 'Frontend' },
     items: [
       { name: 'HTML', icon: 'html5' },
       { name: 'CSS', icon: 'css3' },
       { name: 'React', icon: 'react' },
       { name: 'Next.js', icon: 'nextjs', invert: true },
+      { name: 'Tailwind CSS' },
+      { name: 'Zustand' },
     ],
+  },
+  {
+    key: 'data',
+    label: { en: 'Databases', de: 'Datenbanken' },
+    items: [{ name: 'PostgreSQL' }, { name: 'Supabase' }, { name: 'SQLite' }],
+  },
+  {
+    key: 'desktop',
+    label: { en: 'Desktop', de: 'Desktop' },
+    items: [{ name: 'Electron' }, { name: 'FFmpeg' }, { name: 'FFprobe' }],
+  },
+  {
+    key: 'testing',
+    label: { en: 'Testing', de: 'Tests' },
+    items: [{ name: 'Vitest' }, { name: 'Playwright' }, { name: 'ESLint' }],
   },
   {
     key: 'tools',
     label: { en: 'Tools', de: 'Tools' },
     items: [
       { name: 'Git', icon: 'git' },
+      { name: 'GitHub' },
+      { name: 'Vercel' },
       { name: 'Docker', icon: 'docker' },
     ],
   },
@@ -53,10 +73,10 @@ const groups = [
 
 export default function SkillsSection() {
   return (
-    <section className="skills reveal">
+    <section className="skills reveal" id="stack">
       <div className="shell">
         <div className="skills__head" data-parallax-y="-10">
-          <span className="eyebrow">02 / Stack</span>
+          <span className="eyebrow">03 / Stack</span>
           <h2 className="skills__title">
             <span data-show="en">Tools I use.</span>
             <span data-show="de">Tools, die ich nutze.</span>

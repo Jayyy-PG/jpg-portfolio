@@ -7,8 +7,8 @@ export default function Developer() {
   return (
     <>
       <DeveloperHero />
-      <SkillsSection />
       <ProjectsSection />
+      <SkillsSection />
       <TechStackSection />
     </>
   );

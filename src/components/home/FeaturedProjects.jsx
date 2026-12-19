@@ -1,6 +1,6 @@
 import { useLang } from '../../utils/lang.js';
 
-const stackPreview = ['HTML', 'CSS', 'JavaScript', 'Python'];
+const stackPreview = ['TypeScript', 'React', 'Electron', 'Next.js'];
 
 const photoStack = [
   {
@@ -45,7 +45,6 @@ function CodeCard() {
 }
 
 export default function FeaturedProjects() {
-  const lang = useLang();
 
   return (
     <>
@@ -55,19 +54,19 @@ export default function FeaturedProjects() {
         <div className="shell section__grid">
           <div className="section__num">01 / 04</div>
           <h2 className="section__title" data-parallax-y="-10">
-            <span data-show="en">Code &amp; Craft</span>
-            <span data-show="de">Code &amp; Handwerk</span>
+            <span data-show="en">Projects</span>
+            <span data-show="de">Projekte</span>
           </h2>
           <p className="section__lead">
-            <span data-show="en">Full-Stack Developer · Website Designer · Builder of small useful things.</span>
-            <span data-show="de">Full-Stack Entwickler · Webdesigner · Baut kleine nützliche Dinge.</span>
+            <span data-show="en">I built GlattTube for Windows to organise local media. For WISS HUB, I worked with a team to help students find internships.</span>
+            <span data-show="de">Mit GlattTube verwalte ich lokale Medien unter Windows. Im Team habe ich WISS HUB entwickelt, eine Plattform für die Praktikumssuche.</span>
           </p>
 
           <div className="section__media">
             <div className="codecard" data-parallax-y="22" data-parallax-r="-1">
               <div className="codecard__chrome">
                 <span /><span /><span />
-                <i>jpg.dev — jay.js</i>
+                <i>jaygrenacher.ch — jay.js</i>
               </div>
               <CodeCard />
             </div>
@@ -89,63 +88,67 @@ export default function FeaturedProjects() {
           </div>
 
           <div className="section__cta">
-            <a className="btn" href="/developer">
-              <span data-show="en">Developer page</span>
-              <span data-show="de">Entwickler-Seite</span>
+            <a className="btn" href="/developer#glatttube">
+              GlattTube
               <ArrowIcon />
             </a>
-            <a className="btn btn--ghost" href="/developer#projects">
-              <span data-show="en">See projects</span>
-              <span data-show="de">Projekte</span>
-            </a>
-          </div>
-        </div>
-      </section>
-
-      <section className="section section--photo reveal" id="photo">
-        <div className="shell section__grid">
-          <div className="section__num">02 / 04</div>
-          <h2 className="section__title" data-parallax-y="-10">
-            <span data-show="en">Through the lens</span>
-            <span data-show="de">Durch die Linse</span>
-          </h2>
-          <p className="section__lead">
-            <span data-show="en">Motorsport, nature, and portraits. Shot and edited by me — JPG stands for both the file format and my initials.</span>
-            <span data-show="de">Motorsport, Natur und Porträts. Fotografiert und bearbeitet von mir — JPG steht dabei zugleich für das Dateiformat und meine Initialen.</span>
-          </p>
-
-          <div className="section__media photo-stack">
-            {photoStack.map((photo) => (
-              <div
-                className={`photo-stack__item photo-stack__item--${photo.modifier}`}
-                data-parallax-y={photo.y}
-                data-parallax-r={photo.r}
-                key={photo.id}
-              >
-                <image-slot
-                  id={photo.id}
-                  shape="rounded"
-                  radius="4"
-                  placeholder={photo.placeholder}
-                  src={photo.src}
-                  alt={photo.alt[lang] || photo.alt.en}
-                  loading="lazy"
-                  decoding="async"
-                  style={{ width: '100%', aspectRatio: photo.aspect, background: '#141414' }}
-                />
-              </div>
-            ))}
-          </div>
-
-          <div className="section__cta">
-            <a className="btn" href="/gallery">
-              <span data-show="en">Open gallery</span>
-              <span data-show="de">Galerie öffnen</span>
-              <ArrowIcon />
+            <a className="btn btn--ghost" href="/developer#wisshub">
+              WISS HUB
             </a>
           </div>
         </div>
       </section>
     </>
+  );
+}
+
+export function PhotographyPreview() {
+  const lang = useLang();
+
+  return (
+    <section className="section section--photo reveal" id="photo">
+      <div className="shell section__grid">
+        <div className="section__num">03 / 04</div>
+        <h2 className="section__title" data-parallax-y="-10">
+          <span data-show="en">Through the lens</span>
+          <span data-show="de">Durch die Linse</span>
+        </h2>
+        <p className="section__lead">
+          <span data-show="en">Motorsport, nature, and portraits. Shot and edited by me — JPG stands for both the file format and my initials.</span>
+          <span data-show="de">Motorsport, Natur und Porträts. Fotografiert und bearbeitet von mir — JPG steht dabei zugleich für das Dateiformat und meine Initialen.</span>
+        </p>
+
+        <div className="section__media photo-stack">
+          {photoStack.map((photo) => (
+            <div
+              className={`photo-stack__item photo-stack__item--${photo.modifier}`}
+              data-parallax-y={photo.y}
+              data-parallax-r={photo.r}
+              key={photo.id}
+            >
+              <image-slot
+                id={photo.id}
+                shape="rounded"
+                radius="4"
+                placeholder={photo.placeholder}
+                src={photo.src}
+                alt={photo.alt[lang] || photo.alt.en}
+                loading="lazy"
+                decoding="async"
+                style={{ width: '100%', aspectRatio: photo.aspect, background: '#141414' }}
+              />
+            </div>
+          ))}
+        </div>
+
+        <div className="section__cta">
+          <a className="btn" href="/gallery">
+            <span data-show="en">Open gallery</span>
+            <span data-show="de">Galerie öffnen</span>
+            <ArrowIcon />
+          </a>
+        </div>
+      </div>
+    </section>
   );
 }

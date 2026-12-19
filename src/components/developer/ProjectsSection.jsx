@@ -3,16 +3,52 @@ import { useLang } from '../../utils/lang.js';
 
 const projects = [
   {
-    id: 'wisshub',
+    id: 'glatttube',
     num: '01',
+    name: 'GlattTube',
+    media: '/images/projects/glatttube.svg',
+    mediaAlt: { en: 'GlattTube wordmark.', de: 'GlattTube-Schriftzug.' },
+    fit: 'contain',
+    tag: { en: 'Solo project · Windows 11 · Open source', de: 'Einzelprojekt · Windows 11 · Open Source' },
+    lead: {
+      en: 'I built GlattTube to browse videos, photos and music from a PC, external drives and network shares in one library. The files stay where they are.',
+      de: 'Ich habe GlattTube entwickelt, um Videos, Fotos und Musik vom PC, von externen Laufwerken und aus Netzwerkfreigaben in einer Mediathek zu durchsuchen. Die Dateien bleiben an ihrem Speicherort.',
+    },
+    cta: { type: 'link', href: 'https://github.com/Jayyy-PG/GlattTube' },
+    features: [
+      { en: 'Search titles and tags, organise categories and create playlists', de: 'Titel und Tags durchsuchen, Kategorien verwalten und Playlists erstellen' },
+      { en: 'Switch audio tracks during playback and browse music in a dedicated view', de: 'Audiospuren beim Abspielen wechseln und Musik in einer eigenen Ansicht durchsuchen' },
+      { en: 'Keep archives separate with a dedicated SQLite database per profile', de: 'Archive mit einer eigenen SQLite-Datenbank pro Profil getrennt verwalten' },
+      { en: 'Track background scans and review flagged files', de: 'Scans im Hintergrund verfolgen und gemeldete Dateien prüfen' },
+      { en: 'Trim or compress supported media, rename, move and copy files', de: 'Unterstützte Medien schneiden oder komprimieren, Dateien umbenennen, verschieben und kopieren' },
+    ],
+    stack: [
+      { name: 'Electron' },
+      { name: 'React' },
+      { name: 'TypeScript' },
+      { name: 'Tailwind CSS' },
+      { name: 'Zustand' },
+      { name: 'FFmpeg' },
+      { name: 'FFprobe' },
+      { name: 'SQLite' },
+    ],
+    note: {
+      en: 'The React interface has no direct access to Node.js. A typed Electron bridge connects it to the main process, which manages SQLite and runs FFmpeg and FFprobe separately for previews and exports.',
+      de: 'Die React-Oberfläche hat keinen direkten Zugriff auf Node.js. Über eine typisierte Electron-Schnittstelle spricht sie mit dem Hauptprozess. Er verwaltet SQLite und startet FFmpeg und FFprobe für Vorschauen und Exporte als eigene Prozesse.',
+    },
+  },
+  {
+    id: 'wisshub',
+    num: '02',
     name: 'WISS HUB',
     media: '/images/projects/wiss-hub.webp',
     mediaAlt: { en: 'Screenshot of the WISS HUB web platform.', de: 'Screenshot der Web-Plattform WISS HUB.' },
     fit: 'cover',
-    tag: { en: 'Web platform · In development', de: 'Web-Plattform · In Entwicklung' },
+    alt: true,
+    tag: { en: 'Team project · In development', de: 'Teamprojekt · In Entwicklung' },
     lead: {
-      en: 'A modern web platform connecting WISS IT students with partner companies — students keep a professional profile, companies post internships, both sides find each other and get in touch directly.',
-      de: 'Eine moderne Web-Plattform, die WISS-IT-Studierende mit Partnerfirmen verbindet — Studierende führen ein fachliches Profil, Firmen schreiben Praktika aus, beide finden zueinander und nehmen direkt Kontakt auf.',
+      en: 'Our team built WISS HUB to connect WISS students with companies offering internships. Students can showcase their projects, filter openings and track applications in one place.',
+      de: 'Im Team haben wir WISS HUB entwickelt, um WISS-Studierende und Praktikumsbetriebe zusammenzubringen. Studierende zeigen ihre Projekte, filtern offene Praktika und behalten ihre Bewerbungen im Blick.',
     },
     cta: { type: 'soon' },
     features: [
@@ -20,8 +56,6 @@ const projects = [
       { en: 'Internship marketplace, filterable by workload & technology', de: 'Praktikumsmarktplatz, filterbar nach Pensum & Technologie' },
       { en: 'Applications with a clear status flow & flexible invitations', de: 'Bewerbungen mit klarer Statusfolge & flexiblen Einladungen' },
       { en: 'Smart skill-based internship recommendations', de: 'Intelligente, skill-basierte Praktikums-Empfehlungen' },
-      { en: 'Three roles: students, companies, administration', de: 'Drei Rollen: Studierende, Firmen, Administration' },
-      { en: 'revDSG-compliant, Row-Level-Security, EU hosting', de: 'revDSG-konform, Row-Level-Security, EU-Hosting' },
     ],
     stack: [
       { name: 'TypeScript' },
@@ -34,43 +68,8 @@ const projects = [
       { name: 'Vercel' },
     ],
     note: {
-      en: '180+ modules · strict TypeScript · type-check, lint & tests (Vitest, Playwright) run before every deploy · Lighthouse 100 desktop / 96 mobile.',
-      de: '180+ Module · striktes TypeScript · Typprüfung, Linting & Tests (Vitest, Playwright) vor jedem Deploy · Lighthouse 100 Desktop / 96 Mobile.',
-    },
-  },
-  {
-    id: 'glatttube',
-    num: '02',
-    name: 'GlattTube',
-    media: '/images/projects/glatttube.svg',
-    mediaAlt: { en: 'GlattTube wordmark.', de: 'GlattTube-Schriftzug.' },
-    fit: 'contain',
-    alt: true,
-    tag: { en: 'Desktop · Media hub', de: 'Desktop · Media-Hub' },
-    lead: {
-      en: 'A fast, elegant desktop media hub for Windows — turns scattered videos, images and sounds into a tidy, searchable library, with a player, editing, compression and a downloader.',
-      de: 'Ein schneller, eleganter Desktop-Media-Hub für Windows — macht aus verstreuten Videos, Bildern und Sounds eine aufgeräumte, durchsuchbare Mediathek, mit Player, Schnitt, Komprimierung und Downloader.',
-    },
-    cta: { type: 'link', href: 'https://github.com/Jayyy-PG/glatttube-releases' },
-    features: [
-      { en: 'Media library for video, images & sounds (virtualized grid)', de: 'Mediathek für Video, Bilder & Sounds (virtualisiertes Raster)' },
-      { en: 'Automatic folder organization + live folder watching', de: 'Automatische Ordner-Organisation + Live-Überwachung' },
-      { en: 'Video player: favorites, tags, audio tracks, mini-player', de: 'Video-Player: Favoriten, Tags, Audiospuren, Mini-Player' },
-      { en: 'Timeline cutting with live preview & size estimate', de: 'Schneiden mit Timeline, Live-Vorschau & Grössen-Schätzung' },
-      { en: 'Compress to a target size (H.264)', de: 'Komprimieren auf eine Zielgrösse (H.264)' },
-      { en: 'YouTube downloader (MP4 / MP3) with quality choice', de: 'YouTube-Downloader (MP4 / MP3) mit Qualitätswahl' },
-      { en: 'Favorites, history, playlists & full-text search', de: 'Favoriten, Verlauf, Playlists & Volltextsuche' },
-    ],
-    stack: [
-      { name: 'Electron' },
-      { name: 'React' },
-      { name: 'TypeScript' },
-      { name: 'Tailwind' },
-      { name: 'SQLite' },
-    ],
-    note: {
-      en: 'Local-first desktop app · all data stays under %APPDATA% · packaged with electron-builder · FFmpeg & yt-dlp bundled.',
-      de: 'Local-first Desktop-App · alle Daten bleiben unter %APPDATA% · gepackt mit electron-builder · FFmpeg & yt-dlp gebündelt.',
+      en: 'Students, employers and administrators have different permissions. PostgreSQL row-level security controls which records each role can access.',
+      de: 'Studierende, Betriebe und Administration haben unterschiedliche Rechte. In PostgreSQL regelt Row-Level Security, auf welche Datensätze die jeweilige Rolle zugreifen darf.',
     },
   },
   {
@@ -80,10 +79,9 @@ const projects = [
     wip: true,
     tag: { en: 'In development', de: 'In Entwicklung' },
     lead: {
-      en: 'Something bigger is already in motion. The details stay under wraps for now — but this is the one I am most excited to ship, and it gets its reveal right here.',
-      de: 'Etwas Grösseres ist bereits in Arbeit. Die Details bleiben vorerst unter Verschluss — aber es ist das Projekt, auf das ich mich am meisten freue, und es wird genau hier enthüllt.',
+      en: 'A media library, an internship platform… what comes next? I’m already working on it. The first look will be right here.',
+      de: 'Eine Mediathek, eine Praktikumsplattform … und dann? Ich arbeite schon daran. Den ersten Einblick gibt es genau hier.',
     },
-    cta: { type: 'soon' },
   },
 ];
 
@@ -121,15 +119,15 @@ function ProjectCard({ project, open, onToggle }) {
   const hasDetails = Boolean(project.features);
   const lang = useLang();
   return (
-    <article className={`project reveal${project.alt ? ' project--alt' : ''}`} data-open={open ? 'true' : 'false'}>
+    <article id={project.id} className={`project reveal${project.alt ? ' project--alt' : ''}`} data-open={open ? 'true' : 'false'}>
       <div className="project__num">{project.num}</div>
 
       {project.wip ? (
         <div className="project__media project__media--wip" data-parallax-y="14">
           <div className="project__wip">
             <p className="project__wip-note">
-              <span data-show="en">Nothing to show yet</span>
-              <span data-show="de">Noch nichts zu zeigen</span>
+              <span data-show="en">Project 03 · Under wraps</span>
+              <span data-show="de">Projekt 03 · Noch geheim</span>
             </p>
           </div>
         </div>
@@ -167,7 +165,12 @@ function ProjectCard({ project, open, onToggle }) {
         <p className="project__lead" data-show="de">{project.lead.de}</p>
 
         <div className="project__cta">
-          <Cta cta={project.cta} />
+          {project.cta && <Cta cta={project.cta} />}
+          {project.id === 'glatttube' && (
+            <a className="btn btn--ghost" href={project.cta.href + '/releases/latest'} target="_blank" rel="noopener noreferrer">
+              <span data-show="en">Windows download</span><span data-show="de">Windows-Download</span> <ArrowIcon />
+            </a>
+          )}
           {hasDetails && (
             <button
               className="project__toggle"
@@ -185,7 +188,7 @@ function ProjectCard({ project, open, onToggle }) {
       </div>
 
       {hasDetails && (
-        <div className="project__details" id={`details-${project.id}`}>
+        <div className="project__details" id={`details-${project.id}`} inert={!open}>
           <div className="project__details-inner">
             <div className="project__detail-grid">
               <section className="project__block">
@@ -239,10 +242,10 @@ export default function ProjectsSection() {
     <section className="projects reveal" id="projects">
       <div className="shell">
         <div className="projects__head" data-parallax-y="-10">
-          <span className="eyebrow">03 / Projects</span>
+          <span className="eyebrow">02 / <span data-show="en">Projects</span><span data-show="de">Projekte</span></span>
           <h2 className="projects__title">
-            <span data-show="en">Things I'm building.</span>
-            <span data-show="de">Was ich gerade baue.</span>
+            <span data-show="en">Selected projects.</span>
+            <span data-show="de">Meine Projekte.</span>
           </h2>
         </div>
 

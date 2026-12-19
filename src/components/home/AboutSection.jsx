@@ -1,31 +1,26 @@
-/**
- * Not a process diagram. The three stages below are the actual route Jay
- * took — print, then photography, then software — which is both more honest
- * and more specific than Plan / Design / Build / Improve.
- */
 const stages = [
   {
     num: '01',
     label: { en: 'Print & media design', de: 'Print- und Mediengestaltung' },
     body: {
-      en: 'Flyers, posters, and business cards in print and media. Fixed formats, real margins — and no undo once something went to print.',
-      de: 'Flyer, Poster und Visitenkarten im Print- und Medienbereich. Feste Formate, echte Ränder – und kein Undo, sobald etwas gedruckt war.',
+      en: 'I designed flyers, posters and business cards in InDesign and prepared images for print in Photoshop.',
+      de: 'Ich gestaltete Flyer, Plakate und Visitenkarten in InDesign und bereitete Bilder in Photoshop für den Druck vor.',
     },
   },
   {
     num: '02',
     label: { en: 'Photography', de: 'Fotografie' },
     body: {
-      en: 'Motorsport, nature, and portraits — shot and edited in Lightroom and Photoshop. Photography has further sharpened my eye for composition, framing, and detail.',
-      de: 'Motorsport, Natur und Porträts – fotografiert und bearbeitet in Lightroom und Photoshop. Die Fotografie hat meinen Blick für Bildaufbau, Komposition und Details weiter geschärft.',
+      en: 'I photograph motorsport, nature and portraits. Editing in Lightroom and Photoshop has taught me how much a small change in framing can do.',
+      de: 'Ich fotografiere Motorsport, Natur und Porträts. Beim Bearbeiten in Lightroom und Photoshop sehe ich, wie stark schon ein kleiner Bildausschnitt die Wirkung verändert.',
     },
   },
   {
     num: '03',
     label: { en: 'Application development', de: 'Applikationsentwicklung' },
     body: {
-      en: 'Today, my focus is application development. Alongside my training, I work on personal projects such as WISS HUB and GlattTube. My eye for layout and structure has stayed with me — only the medium has changed.',
-      de: 'Heute liegt mein Fokus auf Applikationsentwicklung. Parallel zur Ausbildung arbeite ich an eigenen Projekten wie WISS HUB und GlattTube. Mein Blick für Layout und Struktur ist geblieben – nur das Medium hat sich verändert.',
+      en: 'I’m in my second year at WISS Zurich, training for the Informatiker EFZ qualification in application development. I build web and desktop apps alongside my studies.',
+      de: 'An der WISS Zürich bin ich im zweiten Ausbildungsjahr zum Informatiker EFZ in der Fachrichtung Applikationsentwicklung. Daneben entwickle ich Web- und Desktop-Apps.',
     },
   },
 ];
@@ -34,7 +29,7 @@ export default function AboutSection() {
   return (
     <section className="section section--about work-section reveal" id="about">
       <div className="shell section__grid work-grid">
-        <div className="section__num">03 / 04</div>
+        <div className="section__num">02 / 04</div>
         <div className="work-heading" data-parallax-y="-10">
           <h2 className="section__title">
             <span data-show="en">From print to software</span>
@@ -44,10 +39,10 @@ export default function AboutSection() {
 
         <div className="work-panel">
           <p className="work-statement" data-show="en">
-            Before moving into software development, I worked in print and media. That's where I learned how much typography, spacing, and layout shape a design. I still bring that perspective into the interfaces I build today.
+I learned about visual hierarchy in print. Now I use it to decide which information belongs front and centre in an app.
           </p>
           <p className="work-statement" data-show="de">
-            Bevor ich in die Softwareentwicklung wechselte, war ich im Print- und Medienbereich tätig. Dort lernte ich, wie stark Typografie, Abstände und Layout die Wirkung eines Designs bestimmen. Diesen Blick nehme ich heute in meine Interfaces mit.
+Im Printbereich habe ich gelernt, den Blick mit Schrift und Abständen zu lenken. Heute nutze ich das, um wichtige Funktionen in einer App sichtbar zu machen.
           </p>
 
           <ol className="path">

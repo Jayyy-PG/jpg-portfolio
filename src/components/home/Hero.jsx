@@ -42,7 +42,7 @@ export default function Hero() {
         </div>
 
         <div className="hero__grid shell">
-          <div className="hero__title">
+          <div className="hero__title" inert={state === 'about'}>
             <a className="hero__logo hero__logo--svg" href="#top" aria-label="JPG">
               <span className="hero__logo-reveal" aria-hidden="true">
                 <img className="hero__logo-img" src="/images/logos/jpg-portfolio-logo.svg" alt="" />
@@ -52,26 +52,30 @@ export default function Hero() {
 
             <p className="hero__fullname">Jay Patric Grenacher</p>
             <p className="hero__subrole">
-              <span data-show="en">Software Engineer · Photographer · Aargau, CH</span>
-              <span data-show="de">Software Engineer · Fotograf · Aargau, CH</span>
+              <span data-show="en">Application development student · WISS Zurich</span>
+              <span data-show="de">Informatiker EFZ in Ausbildung · WISS Zürich</span>
             </p>
 
             <h1 className="hero__tagline">
-              <span data-show="en">I develop both — <em>film</em> and <em>software</em>.</span>
-              <span data-show="de">Ich entwickle beides — <em>Film</em> und <em>Software</em>.</span>
+              <span data-show="en">I build <em>software</em> with an eye for <em>design</em>.</span>
+              <span data-show="de">Ich entwickle <em>Software</em> mit Blick fürs <em>Design</em>.</span>
             </h1>
 
             <div className="hero__cta">
-              <button className="btn btn--lg btn--accent" onClick={openAbout} type="button">
-                <span data-show="en">More about me</span>
-                <span data-show="de">Mehr über mich</span>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M5 12h14M13 5l7 7-7 7" /></svg>
-              </button>
-              <a className="btn btn--ghost btn--lg" href="#sections">
-                <span data-show="en">Explore work</span>
-                <span data-show="de">Arbeiten ansehen</span>
+              <a className="btn btn--lg btn--accent" href="/developer#projects">
+                <span data-show="en">View projects</span>
+                <span data-show="de">Meine Projekte</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7" /></svg>
               </a>
+              <button className="btn btn--ghost btn--lg" onClick={openAbout} type="button">
+                <span data-show="en">About me</span>
+                <span data-show="de">Über mich</span>
+              </button>
             </div>
+            <a className="hero__availability" href="#contact">
+              <span data-show="en">Open to an internship from summer 2027</span>
+              <span data-show="de">Offen für ein Praktikum ab Sommer 2027</span>
+            </a>
           </div>
 
           <aside className="hero__portrait">
@@ -94,10 +98,10 @@ export default function Hero() {
             </div>
           </aside>
 
-          <div className="hero__aboutbox" aria-hidden={state === 'about' ? 'false' : 'true'}>
+          <div className="hero__aboutbox" inert={state !== 'about'} aria-hidden={state === 'about' ? 'false' : 'true'}>
             <div className="hero__aboutbox-head">
-              <span className="eyebrow eyebrow--accent">About me</span>
-              <button className="hero__aboutbox-close" onClick={() => setState('main')} type="button" aria-label="Close">
+              <span className="eyebrow eyebrow--accent">{lang === 'de' ? 'Über mich' : 'About me'}</span>
+              <button className="hero__aboutbox-close" onClick={() => setState('main')} type="button" aria-label={lang === 'de' ? 'Schliessen' : 'Close'}>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M18 6 6 18M6 6l12 12" /></svg>
               </button>
             </div>
@@ -123,29 +127,16 @@ export default function Hero() {
               </div>
 
               <p data-show="en">
-                I'm a second-year <strong>Informatiker EFZ</strong> student specializing in Application Development at <strong>WISS</strong> in Zurich, Switzerland. I'm based in Aargau and currently working on projects including <strong>WISS HUB</strong>, a platform connecting students, projects, and companies.
+                I live in Aargau and study application development at <strong>WISS Zurich</strong>. I’m in the second year of my Swiss <strong>Informatiker EFZ</strong> qualification.
               </p>
               <p data-show="en">
-                Before that, I worked in <strong>print and media</strong>, designing flyers, posters, and business cards and using <strong>Photoshop, Lightroom, and InDesign</strong>. That experience still shapes how I think about typography, spacing, and clear layouts.
-              </p>
-              <p data-show="en">
-                Away from code, I'm into <strong>motorsport</strong>, photography, and sim racing.
-              </p>
-              <p data-show="en">
-                My goal is to keep growing as a software developer while continuing to build my own projects.
-              </p>
-
-              <p data-show="de">
-                Ich bin im zweiten Lehrjahr meiner Ausbildung zum <strong>Informatiker EFZ</strong> mit Fachrichtung Applikationsentwicklung an der <strong>WISS</strong> in Zürich und komme aus dem Aargau. Aktuell arbeite ich unter anderem an <strong>WISS HUB</strong>, einer Plattform, die Studierende, Projekte und Unternehmen miteinander verbindet.
+                I used to design flyers, posters and business cards. I still ask the same question when I build an interface. What should someone notice first?
               </p>
               <p data-show="de">
-                Davor war ich im <strong>Print- und Medienbereich</strong> tätig. Dort habe ich Flyer, Poster und Visitenkarten gestaltet und mit <strong>Photoshop, Lightroom und InDesign</strong> gearbeitet. Diese Erfahrung prägt bis heute meinen Blick für Typografie, Abstände und klare Layouts.
+                Ich komme aus dem Aargau und bin im zweiten Jahr meiner Ausbildung zum <strong>Informatiker EFZ</strong> mit Fachrichtung Applikationsentwicklung an der <strong>WISS Zürich</strong>.
               </p>
               <p data-show="de">
-                Abseits vom Code bin ich grosser <strong>Motorsport</strong>-Fan, fotografiere gerne und fahre regelmässig Simracing.
-              </p>
-              <p data-show="de">
-                Mein Ziel ist, mich in der Softwareentwicklung weiterzuentwickeln und gleichzeitig eigene Projekte umzusetzen.
+                Früher habe ich Flyer, Plakate und Visitenkarten gestaltet. Heute stelle ich mir beim Entwickeln einer Oberfläche dieselbe Frage wie damals. Was soll zuerst ins Auge fallen?
               </p>
             </div>
 

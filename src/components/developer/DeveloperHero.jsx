@@ -4,15 +4,15 @@ export default function DeveloperHero() {
       <div className="shell dev-hero__grid">
         <span className="eyebrow">JPG · Developer</span>
         <h1 className="dev-hero__title" data-parallax-y="-14">
-          <span data-show="en">Building software<br />that makes life easier.</span>
-          <span data-show="de">Software bauen,<br />die das Leben einfacher macht.</span>
+          <span data-show="en">Web &amp;<br />desktop apps.</span>
+          <span data-show="de">Web- &amp;<br />Desktop-Apps.</span>
         </h1>
         <div className="dev-hero__copy">
           <p className="lead" data-show="en">
-            I'm Jay, training as an Informatiker EFZ with a specialization in Application Development. Here you'll find the technologies I work with most and some of my current projects.
+            I study application development at WISS in Zurich. I built GlattTube on my own and worked with a team on WISS HUB, a platform for finding internships.
           </p>
           <p className="lead" data-show="de">
-            Ich bin Jay und mache die Ausbildung zum Informatiker EFZ mit Fachrichtung Applikationsentwicklung. Hier zeige ich die Technologien, mit denen ich hauptsächlich arbeite, und einige meiner aktuellen Projekte.
+            An der WISS Zürich lerne ich Applikationsentwicklung. Meine Windows-App GlattTube habe ich selbst entwickelt, die Praktikumsplattform WISS HUB zusammen mit einem Team.
           </p>
 
           {/* One editorial line of metadata. Separators are attached to the

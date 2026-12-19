@@ -3,8 +3,8 @@ export default function TechStackSection() {
     <section className="dev-cta reveal">
       <div className="shell dev-cta__inner">
         <h3 className="dev-cta__title" data-parallax-y="-10">
-          <span data-show="en">Open to internships, dev roles &amp; freelance briefs.</span>
-          <span data-show="de">Offen für Praktika, Dev-Stellen &amp; Freelance-Aufträge.</span>
+          <span data-show="en">Open to an internship from summer 2027.</span>
+          <span data-show="de">Offen für ein Praktikum ab Sommer 2027.</span>
         </h3>
         <a className="btn btn--lg" href="/#contact">
           <span data-show="en">Get in touch</span><span data-show="de">Kontakt aufnehmen</span>

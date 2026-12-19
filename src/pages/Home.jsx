@@ -1,5 +1,5 @@
 import Hero from '../components/home/Hero.jsx';
-import FeaturedProjects from '../components/home/FeaturedProjects.jsx';
+import FeaturedProjects, { PhotographyPreview } from '../components/home/FeaturedProjects.jsx';
 import AboutSection from '../components/home/AboutSection.jsx';
 import ContactPreview from '../components/home/ContactPreview.jsx';
 
@@ -9,6 +9,7 @@ export default function Home() {
       <Hero />
       <FeaturedProjects />
       <AboutSection />
+      <PhotographyPreview />
       <ContactPreview />
     </>
   );

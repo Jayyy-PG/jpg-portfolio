@@ -30,11 +30,11 @@ export const routes = [
     meta: {
       en: {
         title: 'Jay Patric Grenacher — JPG Portfolio',
-        description: 'Jay Patric Grenacher — software developer and photographer from Aargau, Switzerland. Currently building WISS HUB and GlattTube.',
+        description: 'Jay Patric Grenacher — application development student at WISS Zurich and photographer from Aargau. Explore GlattTube and WISS HUB.',
       },
       de: {
         title: 'Jay Patric Grenacher — JPG Portfolio',
-        description: 'Jay Patric Grenacher — Softwareentwickler und Fotograf aus dem Aargau. Entwickelt aktuell WISS HUB und GlattTube.',
+        description: 'Jay Patric Grenacher — Informatiker EFZ in Ausbildung an der WISS Zürich und Fotograf aus dem Aargau. Entdecke GlattTube und WISS HUB.',
       },
     },
   },
@@ -46,11 +46,11 @@ export const routes = [
     meta: {
       en: {
         title: 'Developer — Jay Patric Grenacher',
-        description: 'The stack Jay Patric Grenacher works with and the projects he is shipping: WISS HUB, GlattTube and what comes next.',
+        description: 'GlattTube, a Windows media library by Jay Patric Grenacher, and WISS HUB, a team project for finding internships.',
       },
       de: {
         title: 'Entwickler — Jay Patric Grenacher',
-        description: 'Der Stack, mit dem Jay Patric Grenacher arbeitet, und die Projekte, die er gerade ausliefert: WISS HUB, GlattTube und mehr.',
+        description: 'GlattTube, die Windows-Mediathek von Jay Patric Grenacher, und WISS HUB, eine im Team entwickelte Praktikumsplattform.',
       },
     },
   },

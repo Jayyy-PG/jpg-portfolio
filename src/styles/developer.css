@@ -77,6 +77,7 @@
 }
 
 .dev-hero__meta {
+  list-style: none;
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
@@ -235,7 +236,7 @@
   grid-template-rows: auto 1fr;
   gap: 18px 44px;
   align-items: start;
-  /* Per-project accent (overridden by nth-of-type rules below). */
+  /* Per-project accent (overridden by project IDs below). */
   --proj-accent: var(--accent);
   --proj-accent-rgb: 255, 122, 61;
 }
@@ -326,14 +327,14 @@
   margin-bottom: -4px;
 }
 
-/* Per-project accent: 01 purple, 02 GlattTube red (matches its logo). Any
-   card without its own brand keeps the site accent from .project above. */
-.project:nth-of-type(1) {
+.project[id] { scroll-margin-top: 84px; }
+
+.project#wisshub {
   --proj-accent: #d44df0;
   --proj-accent-rgb: 212, 77, 240;
 }
 
-.project:nth-of-type(2) {
+.project#glatttube {
   --proj-accent: #e8362c;
   --proj-accent-rgb: 232, 54, 44;
 }
